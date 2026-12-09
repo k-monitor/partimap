@@ -478,7 +478,7 @@ onBeforeUnmount(() => {
 				</div>
 				<div class="news-line" aria-hidden="true" />
 				<div class="text-center mt-4">
-					<a href="https://k.blog.hu" target="_blank" rel="noopener" class="btn-landing-outline">{{ t('landing.news.readMore') }}</a>
+					<a href="https://k.blog.hu/tags/partimap" target="_blank" rel="noopener" class="btn-landing-outline">{{ t('landing.news.readMore') }}</a>
 				</div>
 			</div>
 		</section>
