@@ -41,9 +41,9 @@ jobs:
           script_stop: true
           script: |
             cd ${{ secrets.DEMO_DIR }}
+            git pull --rebase
             . ~/.nvm/nvm.sh
             nvm use
-            git pull --rebase
             pnpm run migrate
             rm -rf .output
             mv .next/.output .output
