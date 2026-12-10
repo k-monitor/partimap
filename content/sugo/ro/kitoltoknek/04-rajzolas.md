@@ -8,7 +8,7 @@ Dacă este nevoie, mărește zona dorită sau, făcând clic pe pictograma de lo
 Pentru aceasta trebuie să permiți în browser partajarea poziției curente.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-tasks.png" alt="Sarcinile pe hartă ale respondenților" />
+	<img src="/help/sugo/en/kitoltoknek-draw-tasks.jpg" alt="Sarcinile pe hartă ale respondenților" />
 	<figcaption>Variante de sarcini pe hartă pentru respondenți</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ Dacă trebuie să marchezi un traseu sau un tronson:
 4. Pentru finalizare, fă dublu clic pe punctul final.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-line.png" alt="Desenarea unei linii" />
+	<img src="/help/sugo/en/kitoltoknek-draw-line.jpg" alt="Desenarea unei linii" />
 	<figcaption>Desenarea unei linii pe o pagină cu hartă interactivă</figcaption>
 </figure>
 
@@ -64,7 +64,7 @@ Dacă vrei să marchezi o zonă întreagă:
 3. Închide zona făcând clic pe punctul de pornire.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-polygon.png" alt="Marcarea unei zone" />
+	<img src="/help/sugo/en/kitoltoknek-draw-polygon.jpg" alt="Marcarea unei zone" />
 	<figcaption>Marcarea unei zone pe o pagină cu hartă interactivă</figcaption>
 </figure>
 

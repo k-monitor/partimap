@@ -17,12 +17,13 @@ En los datos generales y la configuración están disponibles las siguientes opc
 5. configurar la protección con contraseña para restringir quién puede rellenar la encuesta;
 6. indicar un texto y una imagen de vista previa de Facebook personalizados;
 7. indicar los datos de contacto del responsable del tratamiento de datos;
-8. configurar un mensaje de agradecimiento personalizado y un enlace de redirección;
-9. activar y desactivar los botones para compartir (Facebook, X/Twitter, correo electrónico);
-10. solicitar notificaciones por correo electrónico cada hora o diarias sobre las nuevas respuestas.
+8. describir la finalidad del tratamiento de datos;
+9. configurar un mensaje de agradecimiento personalizado;
+10. configurar un enlace de redirección y activar y desactivar los botones para compartir (Facebook, X/Twitter, correo electrónico);
+11. solicitar notificaciones por correo electrónico cada hora o diarias sobre las nuevas respuestas.
 
 <figure>
-	<img src="/help/sugo/keszites-datasheet.jpg" alt="Partes de la ficha de la encuesta" />
+	<img src="/help/sugo/en/keszites-datasheet.jpg" alt="Partes de la ficha de la encuesta" />
 	<figcaption>Partes de la ficha de la encuesta</figcaption>
 </figure>
 

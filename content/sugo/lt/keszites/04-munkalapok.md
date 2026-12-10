@@ -9,7 +9,7 @@ Spustelėję mygtuką **Pridėkite naują darbalapį**, galite sukurti naują da
 Darbalapių tvarką galima keisti rodyklėmis aukštyn ir žemyn, o nebereikalingus darbalapius galima ištrinti spustelėjus šiukšliadėžės piktogramą.
 
 <figure>
-	<img src="/help/sugo/keszites-sheet-list.png" alt="Darbalapių sąrašas" />
+	<img src="/help/sugo/en/keszites-sheet-list.jpg" alt="Darbalapių sąrašas" />
 	<figcaption>Darbalapių sąrašas</figcaption>
 </figure>
 
@@ -21,7 +21,7 @@ Darbalapiui galima nustatyti vieną iš šių tipų:
 - Žemėlapio užduotys
 
 <figure>
-	<img src="/help/sugo/keszites-sheet-types.jpg" alt="Darbalapių tipai" />
+	<img src="/help/sugo/en/keszites-sheet-types.jpg" alt="Darbalapių tipai" />
 	<figcaption>Darbalapių tipai</figcaption>
 </figure>
 

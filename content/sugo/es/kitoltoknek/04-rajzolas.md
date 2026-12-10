@@ -8,7 +8,7 @@ Si es necesario, acerca el mapa a la zona deseada o haz clic en el icono de ubic
 Para ello, debes permitir en el navegador que se comparta tu ubicación actual.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-tasks.png" alt="Tareas de mapa de los encuestados" />
+	<img src="/help/sugo/en/kitoltoknek-draw-tasks.jpg" alt="Tareas de mapa de los encuestados" />
 	<figcaption>Variantes de tareas de mapa para los encuestados</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ Si tienes que marcar una ruta o un tramo:
 4. Para terminar la línea, haz doble clic en el punto final.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-line.png" alt="Dibujo de una línea" />
+	<img src="/help/sugo/en/kitoltoknek-draw-line.jpg" alt="Dibujo de una línea" />
 	<figcaption>Dibujo de una línea en una hoja de trabajo con mapa interactivo</figcaption>
 </figure>
 
@@ -64,7 +64,7 @@ Si quieres marcar un área completa:
 3. Cierra el área haciendo clic en el punto de inicio.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-polygon.png" alt="Marcado de un área" />
+	<img src="/help/sugo/en/kitoltoknek-draw-polygon.jpg" alt="Marcado de un área" />
 	<figcaption>Marcado de un área en una hoja de trabajo con mapa interactivo</figcaption>
 </figure>
 

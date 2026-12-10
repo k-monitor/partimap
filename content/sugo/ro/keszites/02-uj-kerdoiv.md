@@ -10,7 +10,7 @@ Un chestionar nou îl poți crea pe pagina **Chestionare**.
 Astfel se creează noul chestionar.
 
 <figure>
-	<img src="/help/sugo/keszites-new-survey.jpg" alt="Crearea unui chestionar" />
+	<img src="/help/sugo/en/keszites-new-survey.jpg" alt="Crearea unui chestionar" />
 	<figcaption>Procesul de creare a unui chestionar</figcaption>
 </figure>
 

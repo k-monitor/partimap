@@ -5,7 +5,7 @@ On some sheets, you can browse the elements drawn on the map.
 ## Using the map
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-map-controls.jpg" alt="Visitor interactions on map sheets" />
+	<img src="/help/sugo/en/kitoltoknek-map-controls.jpg" alt="Visitor interactions on map sheets" />
 	<figcaption>Visitor interactions on map sheets.</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ You can open them:
 - or from the list in the sidebar.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-open-features.jpg" alt="Opening map elements" />
+	<img src="/help/sugo/en/kitoltoknek-open-features.jpg" alt="Opening map elements" />
 	<figcaption>Ways to open map elements on map sheets</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ The rating can take the following forms:
 ### Star rating
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-rating-stars.png" alt="Star rating" />
+	<img src="/help/sugo/en/kitoltoknek-rating-stars.jpg" alt="Star rating" />
 	<figcaption>Rating options on map sheets: star type</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ You can rate the elements with stars on a scale of up to five.
 ### Like / dislike rating
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-rating-like.png" alt="Like / dislike rating" />
+	<img src="/help/sugo/en/kitoltoknek-rating-like.jpg" alt="Like / dislike rating" />
 	<figcaption>Rating options on map sheets: like/dislike button type</figcaption>
 </figure>
 

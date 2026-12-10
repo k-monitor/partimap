@@ -10,7 +10,7 @@ Puedes crear una encuesta nueva en la página **Encuestas**.
 Así se crea la nueva encuesta.
 
 <figure>
-	<img src="/help/sugo/keszites-new-survey.jpg" alt="Creación de una encuesta" />
+	<img src="/help/sugo/en/keszites-new-survey.jpg" alt="Creación de una encuesta" />
 	<figcaption>Proceso de creación de una encuesta</figcaption>
 </figure>
 

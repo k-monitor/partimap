@@ -38,6 +38,6 @@ When editing the sheet, you can set:
 > ⚠️ **Important:** Changes are only stored when you click the **Save** button. Saved changes appear in the public survey immediately.
 
 <figure>
-	<img src="/help/sugo/keszites-map-question-sheet.png" alt="Questions and map sheet interface" />
+	<img src="/help/sugo/en/keszites-map-question-sheet.jpg" alt="Questions and map sheet interface" />
 	<figcaption>Questions and map sheet interface</figcaption>
 </figure>

@@ -31,7 +31,7 @@ On the Questions sheet, you can edit the following:
 > ⚠️ **Important:** Changes are only stored when you click the **Save** button. Saved changes appear in the public survey immediately.
 
 <figure>
-	<img src="/help/sugo/keszites-question-sheet.png" alt="Questions sheet interface" />
+	<img src="/help/sugo/en/keszites-question-sheet.jpg" alt="Questions sheet interface" />
 	<figcaption>Questions sheet interface</figcaption>
 </figure>
 
@@ -46,12 +46,12 @@ In the Survey block, questions can be:
 - By ticking the Add responses to map markings for analysis purposes option, the answer is included in the map exports (.kml), so the map data can later be filtered and analyzed.
 
 <figure>
-	<img src="/help/sugo/keszites-question-actions.png" alt="Question-related actions" />
+	<img src="/help/sugo/en/keszites-question-actions.jpg" alt="Question-related actions" />
 	<figcaption>Question-related actions: copy, move, delete</figcaption>
 </figure>
 
 <figure>
-	<img src="/help/sugo/keszites-question-modal.png" alt="Question editing window" />
+	<img src="/help/sugo/en/keszites-question-modal.jpg" alt="Question editing window" />
 	<figcaption>Question-related actions: making a question required, the “Show only if...” function</figcaption>
 </figure>
 

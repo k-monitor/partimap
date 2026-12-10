@@ -38,6 +38,6 @@ La editarea paginii se pot seta:
 > ⚠️ **Important:** Modificările sunt înregistrate doar după ce faci clic pe butonul **Salvează**. Modificările salvate apar imediat în chestionarul public.
 
 <figure>
-	<img src="/help/sugo/keszites-map-question-sheet.png" alt="Interfața paginii de tip Întrebări și hartă" />
+	<img src="/help/sugo/en/keszites-map-question-sheet.jpg" alt="Interfața paginii de tip Întrebări și hartă" />
 	<figcaption>Interfața paginii de tip Întrebări și hartă</figcaption>
 </figure>

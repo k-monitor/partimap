@@ -27,6 +27,6 @@ Darbalapyje „Tekstas“ galima redaguoti šiuos elementus:
 > ⚠️ **Svarbu:** Pakeitimai įrašomi tik spustelėjus mygtuką **Išsaugoti**. Išsaugoti pakeitimai iš karto rodomi viešoje apklausoje.
 
 <figure>
-	<img src="/help/sugo/keszites-text-sheet.png" alt="Tekstinio darbalapio sąsaja" />
+	<img src="/help/sugo/en/keszites-text-sheet.jpg" alt="Tekstinio darbalapio sąsaja" />
 	<figcaption>Tekstinio darbalapio sąsaja</figcaption>
 </figure>

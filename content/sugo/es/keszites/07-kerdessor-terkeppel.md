@@ -38,6 +38,6 @@ Al editar la hoja de trabajo se puede indicar:
 > ⚠️ **Importante:** Los cambios solo se registran al hacer clic en el botón **Guardar**. Los cambios guardados aparecen inmediatamente en la encuesta pública.
 
 <figure>
-	<img src="/help/sugo/keszites-map-question-sheet.png" alt="Interfaz de la hoja de trabajo de tipo Preguntas y mapa" />
+	<img src="/help/sugo/en/keszites-map-question-sheet.jpg" alt="Interfaz de la hoja de trabajo de tipo Preguntas y mapa" />
 	<figcaption>Interfaz de la hoja de trabajo de tipo Preguntas y mapa</figcaption>
 </figure>

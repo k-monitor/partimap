@@ -10,7 +10,7 @@ Eine neue Umfrage erstellen Sie auf der Seite **Umfragen**.
 Damit wird die neue Umfrage angelegt.
 
 <figure>
-	<img src="/help/sugo/keszites-new-survey.jpg" alt="Umfrage erstellen" />
+	<img src="/help/sugo/en/keszites-new-survey.jpg" alt="Umfrage erstellen" />
 	<figcaption>Ablauf beim Erstellen einer Umfrage</figcaption>
 </figure>
 

@@ -8,7 +8,7 @@ Jei reikia, priartinkite norimą vietovę arba spustelėję vietos žymeklio pik
 Tam naršyklėje turite leisti bendrinti savo dabartinę buvimo vietą.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-tasks.png" alt="Respondentų žemėlapio užduotys" />
+	<img src="/help/sugo/en/kitoltoknek-draw-tasks.jpg" alt="Respondentų žemėlapio užduotys" />
 	<figcaption>Respondentų žemėlapio užduočių variantai</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ Jei reikia pažymėti maršrutą ar atkarpą:
 4. Norėdami liniją užbaigti, dukart spustelėkite pabaigos tašką.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-line.png" alt="Linijos brėžimas" />
+	<img src="/help/sugo/en/kitoltoknek-draw-line.jpg" alt="Linijos brėžimas" />
 	<figcaption>Linijos brėžimas interaktyviame žemėlapio darbalapyje</figcaption>
 </figure>
 
@@ -64,7 +64,7 @@ Jei norite pažymėti visą teritoriją:
 3. Spustelėję pradžios tašką, uždarykite teritoriją.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-polygon.png" alt="Teritorijos žymėjimas" />
+	<img src="/help/sugo/en/kitoltoknek-draw-polygon.jpg" alt="Teritorijos žymėjimas" />
 	<figcaption>Teritorijos žymėjimas interaktyviame žemėlapio darbalapyje</figcaption>
 </figure>
 

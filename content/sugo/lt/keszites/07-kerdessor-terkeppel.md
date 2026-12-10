@@ -38,6 +38,6 @@ Redaguojant darbalapį galima nurodyti:
 > ⚠️ **Svarbu:** Pakeitimai įrašomi tik spustelėjus mygtuką **Išsaugoti**. Išsaugoti pakeitimai iš karto rodomi viešoje apklausoje.
 
 <figure>
-	<img src="/help/sugo/keszites-map-question-sheet.png" alt="Darbalapio „Klausimai ir žemėlapis“ sąsaja" />
+	<img src="/help/sugo/en/keszites-map-question-sheet.jpg" alt="Darbalapio „Klausimai ir žemėlapis“ sąsaja" />
 	<figcaption>Darbalapio „Klausimai ir žemėlapis“ sąsaja</figcaption>
 </figure>

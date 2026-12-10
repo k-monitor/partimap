@@ -5,7 +5,7 @@ To move on from the first page of the survey, you must accept the **Terms of Use
 You can navigate between the pages of the survey with the blue **Next and Back buttons** at the bottom.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-consent.jpg" alt="Accepting the Privacy Policy" />
+	<img src="/help/sugo/en/kitoltoknek-consent.jpg" alt="Accepting the Privacy Policy" />
 	<figcaption>You must accept the Privacy Policy to view and fill in the survey</figcaption>
 </figure>
 

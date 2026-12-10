@@ -60,7 +60,7 @@ Importavimo lange taip pat rodomas iš kiekvieno šaltinio galimų importuoti el
 Žemėlapiuose taip pat galima ieškoti konkretaus elemento. Paieškos funkcija leidžia ieškoti tarp mūsų sukurtų žemėlapio elementų.
 
 <figure>
-	<img src="/help/sugo/keszites-map-task-sheet.png" alt="Darbalapio „Žemėlapio užduotys“ sąsaja" />
+	<img src="/help/sugo/en/keszites-map-task-sheet.jpg" alt="Darbalapio „Žemėlapio užduotys“ sąsaja" />
 	<figcaption>Darbalapio „Žemėlapio užduotys“ sąsaja</figcaption>
 </figure>
 
