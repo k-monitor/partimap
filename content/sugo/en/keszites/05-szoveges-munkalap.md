@@ -27,6 +27,6 @@ On the Text sheet, you can edit the following:
 > ⚠️ **Important:** Changes are only stored when you click the **Save** button. Saved changes appear in the public survey immediately.
 
 <figure>
-	<img src="/help/sugo/keszites-text-sheet.png" alt="Text sheet interface" />
+	<img src="/help/sugo/en/keszites-text-sheet.jpg" alt="Text sheet interface" />
 	<figcaption>Text sheet interface</figcaption>
 </figure>

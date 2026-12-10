@@ -10,7 +10,7 @@ You can create a new survey on the **Surveys** page.
 This creates the new survey.
 
 <figure>
-	<img src="/help/sugo/keszites-new-survey.jpg" alt="Creating a survey" />
+	<img src="/help/sugo/en/keszites-new-survey.jpg" alt="Creating a survey" />
 	<figcaption>How to create a survey</figcaption>
 </figure>
 

@@ -9,7 +9,7 @@ Click the **Add new sheet** button to create a new sheet and start putting toget
 You can change the order of the sheets with the up and down arrows, and delete sheets you no longer need by clicking the trash can icon.
 
 <figure>
-	<img src="/help/sugo/keszites-sheet-list.png" alt="List of sheets" />
+	<img src="/help/sugo/en/keszites-sheet-list.jpg" alt="List of sheets" />
 	<figcaption>List of sheets</figcaption>
 </figure>
 
@@ -21,7 +21,7 @@ Each sheet can be set to one of the following types:
 - Map tasks
 
 <figure>
-	<img src="/help/sugo/keszites-sheet-types.jpg" alt="Sheet types" />
+	<img src="/help/sugo/en/keszites-sheet-types.jpg" alt="Sheet types" />
 	<figcaption>Sheet types</figcaption>
 </figure>
 

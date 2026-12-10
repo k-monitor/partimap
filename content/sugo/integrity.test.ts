@@ -4,8 +4,9 @@ import { describe, expect, it } from 'vitest';
 
 // Translations of the Súgó must keep the structure of the Hungarian original:
 // the same files (their names are the page slugs), a title on the first line
-// of every file and the same images.
+// of every file and the same images, or translated screenshots of them.
 const SOURCE_LOCALE = 'hu';
+const PUBLIC_DIR = path.join(__dirname, '../../public');
 
 function listLocales(dir: string) {
 	return fs
@@ -28,6 +29,12 @@ function read(locale: string, file: string) {
 
 function imageSources(md: string) {
 	return Array.from(md.matchAll(/<img[^>]*\ssrc="([^"]*)"/g), (match) => match[1]);
+}
+
+// A translation may show a screenshot of its own UI instead of the original:
+// `/help/sugo/<locale>/<name>.<any extension>` replaces `/help/sugo/<name>.<ext>`.
+function originalImage(src: string, locale: string) {
+	return src.replace(`/help/sugo/${locale}/`, '/help/sugo/').replace(/\.\w+$/, '');
 }
 
 const locales = listLocales(__dirname);
@@ -54,7 +61,12 @@ describe.each(locales)('%s', (locale) => {
 	it.each(sourceFiles)('%s has a title and the original images', (file) => {
 		const md = read(locale, file);
 		expect(md).toMatch(/^# \S/);
-		expect(imageSources(md)).toEqual(imageSources(read(SOURCE_LOCALE, file)));
+		expect(imageSources(md).map((src) => originalImage(src, locale))).toEqual(
+			imageSources(read(SOURCE_LOCALE, file)).map((src) => originalImage(src, SOURCE_LOCALE)),
+		);
+		for (const src of imageSources(md)) {
+			expect(fs.existsSync(path.join(PUBLIC_DIR, src)), `${src} exists`).toBe(true);
+		}
 		if (locale !== SOURCE_LOCALE) {
 			expect(md).not.toMatch(/\]\(\/hu\/|href="\/hu\//);
 		}

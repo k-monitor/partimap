@@ -19,7 +19,7 @@ Questions marked with an asterisk (\*) are required.
 Until you answer them, you cannot move on to the next sheet or submit the survey.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-required.jpg" alt="How required questions are marked" />
+	<img src="/help/sugo/en/kitoltoknek-required.jpg" alt="How required questions are marked" />
 	<figcaption>Required questions are marked with a red asterisk; you cannot move on without answering them. You can delete your answer with the eraser icon.</figcaption>
 </figure>
 

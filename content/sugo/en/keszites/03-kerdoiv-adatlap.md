@@ -17,12 +17,13 @@ The general details and settings include the following options:
 5. setting up password protection to restrict who can respond;
 6. setting a custom Facebook preview text and image;
 7. entering the contact details of the data controller;
-8. setting a custom thank-you message and redirect link;
-9. turning the share buttons (Facebook, X/Twitter, email) on and off;
-10. requesting hourly or daily email notifications about new submissions.
+8. describing the purpose of data collection;
+9. setting a custom thank-you message;
+10. setting a redirect link and turning the share buttons (Facebook, X/Twitter, email) on and off;
+11. requesting hourly or daily email notifications about new submissions.
 
 <figure>
-	<img src="/help/sugo/keszites-datasheet.jpg" alt="Parts of the survey data sheet" />
+	<img src="/help/sugo/en/keszites-datasheet.jpg" alt="Parts of the survey data sheet" />
 	<figcaption>Parts of the survey data sheet</figcaption>
 </figure>
 
