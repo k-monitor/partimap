@@ -19,7 +19,7 @@ Poți și să ștergi răspunsul dat la o întrebare, făcând clic pe pictogram
 Până nu răspunzi la ele, nu poți trece la pagina următoare și nici nu poți trimite chestionarul.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-required.jpg" alt="Marcarea întrebărilor obligatorii" />
+	<img src="/help/sugo/en/kitoltoknek-required.jpg" alt="Marcarea întrebărilor obligatorii" />
 	<figcaption>În fața întrebărilor obligatorii apare un asterisc roșu; fără să le completezi, nu poți merge mai departe. Cu radiera îți poți șterge răspunsul.</figcaption>
 </figure>
 

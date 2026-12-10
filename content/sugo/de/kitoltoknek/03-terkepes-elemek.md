@@ -5,7 +5,7 @@ Auf einigen Arbeitsblättern können Sie die auf der Karte eingezeichneten Eleme
 ## Bedienung der Karte
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-map-controls.jpg" alt="Interaktionen der Teilnehmenden auf Karten-Arbeitsblättern" />
+	<img src="/help/sugo/en/kitoltoknek-map-controls.jpg" alt="Interaktionen der Teilnehmenden auf Karten-Arbeitsblättern" />
 	<figcaption>Interaktionen der Teilnehmenden auf Karten-Arbeitsblättern.</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ Sie können diese öffnen:
 - oder über die Liste in der Seitenleiste.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-open-features.jpg" alt="Kartenelemente öffnen" />
+	<img src="/help/sugo/en/kitoltoknek-open-features.jpg" alt="Kartenelemente öffnen" />
 	<figcaption>Möglichkeiten zum Öffnen von Kartenelementen auf Karten-Arbeitsblättern</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Die Bewertung kann folgende Form haben:
 ### Sternebewertung
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-rating-stars.png" alt="Sternebewertung" />
+	<img src="/help/sugo/en/kitoltoknek-rating-stars.jpg" alt="Sternebewertung" />
 	<figcaption>Bewertungsmöglichkeiten auf Karten-Arbeitsblättern: Sterne</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Sie können die Elemente mit Sternen auf einer Skala von höchstens fünf Sterne
 ### Bewertung „Daumen hoch/runter“
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-rating-like.png" alt="Bewertung mit Daumen hoch / Daumen runter" />
+	<img src="/help/sugo/en/kitoltoknek-rating-like.jpg" alt="Bewertung mit Daumen hoch / Daumen runter" />
 	<figcaption>Bewertungsmöglichkeiten auf Karten-Arbeitsblättern: Daumen-hoch/runter-Schaltflächen</figcaption>
 </figure>
 

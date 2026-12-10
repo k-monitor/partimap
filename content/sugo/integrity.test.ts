@@ -31,10 +31,12 @@ function imageSources(md: string) {
 	return Array.from(md.matchAll(/<img[^>]*\ssrc="([^"]*)"/g), (match) => match[1]);
 }
 
-// A translation may show a screenshot of its own UI instead of the original:
-// `/help/sugo/<locale>/<name>.<any extension>` replaces `/help/sugo/<name>.<ext>`.
-function originalImage(src: string, locale: string) {
-	return src.replace(`/help/sugo/${locale}/`, '/help/sugo/').replace(/\.\w+$/, '');
+// A translation may show a screenshot of a translated UI instead of the
+// original: `/help/sugo/<locale>/<name>.<any extension>` replaces
+// `/help/sugo/<name>.<ext>`. The locale need not be its own, e.g. the German
+// guide shows the English screenshots.
+function originalImage(src: string) {
+	return src.replace(/^\/help\/sugo\/[a-z]{2}\//, '/help/sugo/').replace(/\.\w+$/, '');
 }
 
 const locales = listLocales(__dirname);
@@ -61,8 +63,8 @@ describe.each(locales)('%s', (locale) => {
 	it.each(sourceFiles)('%s has a title and the original images', (file) => {
 		const md = read(locale, file);
 		expect(md).toMatch(/^# \S/);
-		expect(imageSources(md).map((src) => originalImage(src, locale))).toEqual(
-			imageSources(read(SOURCE_LOCALE, file)).map((src) => originalImage(src, SOURCE_LOCALE)),
+		expect(imageSources(md).map(originalImage)).toEqual(
+			imageSources(read(SOURCE_LOCALE, file)).map(originalImage),
 		);
 		for (const src of imageSources(md)) {
 			expect(fs.existsSync(path.join(PUBLIC_DIR, src)), `${src} exists`).toBe(true);

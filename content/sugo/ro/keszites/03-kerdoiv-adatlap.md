@@ -17,12 +17,13 @@ Printre datele și setările generale sunt disponibile următoarele opțiuni:
 5. setarea accesului restricționat prin parolă, pentru a limita cercul respondenților;
 6. introducerea unui text și a unei imagini de previzualizare Facebook personalizate;
 7. introducerea datelor de contact ale operatorului de date;
-8. setarea unui mesaj de mulțumire personalizat și a unui link de redirecționare;
-9. activarea și dezactivarea butoanelor de distribuire (Facebook, X/Twitter, e-mail);
-10. solicitarea de notificări prin e-mail, orare sau zilnice, despre completările noi.
+8. descrierea scopului colectării datelor;
+9. setarea unui mesaj de mulțumire personalizat;
+10. setarea unui link de redirecționare și activarea și dezactivarea butoanelor de distribuire (Facebook, X/Twitter, e-mail);
+11. solicitarea de notificări prin e-mail, orare sau zilnice, despre completările noi.
 
 <figure>
-	<img src="/help/sugo/keszites-datasheet.jpg" alt="Părțile fișei chestionarului" />
+	<img src="/help/sugo/en/keszites-datasheet.jpg" alt="Părțile fișei chestionarului" />
 	<figcaption>Părțile fișei chestionarului</figcaption>
 </figure>
 

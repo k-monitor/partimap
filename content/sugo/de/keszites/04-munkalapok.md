@@ -9,7 +9,7 @@ Mit einem Klick auf die Schaltfläche **Neues Blatt hinzufügen** erstellen Sie 
 Die Reihenfolge der Arbeitsblätter lässt sich mit den Pfeilen nach oben und unten ändern; mit einem Klick auf das Papierkorbsymbol löschen Sie nicht mehr benötigte Arbeitsblätter.
 
 <figure>
-	<img src="/help/sugo/keszites-sheet-list.png" alt="Liste der Arbeitsblätter" />
+	<img src="/help/sugo/en/keszites-sheet-list.jpg" alt="Liste der Arbeitsblätter" />
 	<figcaption>Liste der Arbeitsblätter</figcaption>
 </figure>
 
@@ -21,7 +21,7 @@ Arbeitsblätter können auf einen der folgenden Typen eingestellt werden:
 - Kartenaufgaben
 
 <figure>
-	<img src="/help/sugo/keszites-sheet-types.jpg" alt="Typen von Arbeitsblättern" />
+	<img src="/help/sugo/en/keszites-sheet-types.jpg" alt="Typen von Arbeitsblättern" />
 	<figcaption>Typen von Arbeitsblättern</figcaption>
 </figure>
 

@@ -17,12 +17,13 @@ Bendruosiuose duomenyse ir nustatymuose galimos šios parinktys:
 5. slaptažodžio apsaugos nustatymas respondentų ratui apriboti;
 6. individualaus Facebook peržiūros teksto ir paveikslėlio nurodymas;
 7. duomenų valdytojo kontaktų nurodymas;
-8. individualios padėkos žinutės ir peradresavimo nuorodos nustatymas;
-9. dalijimosi mygtukų (Facebook, X/Twitter, el. paštas) įjungimas ir išjungimas;
-10. el. pašto pranešimų apie naujus atsakymus užsakymas kas valandą arba kas dieną.
+8. duomenų rinkimo tikslo aprašymas;
+9. individualios padėkos žinutės nustatymas;
+10. peradresavimo nuorodos nustatymas ir dalijimosi mygtukų (Facebook, X/Twitter, el. paštas) įjungimas ir išjungimas;
+11. el. pašto pranešimų apie naujus atsakymus užsakymas kas valandą arba kas dieną.
 
 <figure>
-	<img src="/help/sugo/keszites-datasheet.jpg" alt="Apklausos duomenų lapo dalys" />
+	<img src="/help/sugo/en/keszites-datasheet.jpg" alt="Apklausos duomenų lapo dalys" />
 	<figcaption>Apklausos duomenų lapo dalys</figcaption>
 </figure>
 

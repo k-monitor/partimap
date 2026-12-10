@@ -9,7 +9,7 @@ Haciendo clic en el botón **Agregar nueva hoja de trabajo** puedes crear una ho
 El orden de las hojas de trabajo se puede cambiar con las flechas hacia arriba y hacia abajo, y las hojas que ya no necesites se pueden eliminar haciendo clic en el icono de la papelera.
 
 <figure>
-	<img src="/help/sugo/keszites-sheet-list.png" alt="Lista de hojas de trabajo" />
+	<img src="/help/sugo/en/keszites-sheet-list.jpg" alt="Lista de hojas de trabajo" />
 	<figcaption>Lista de hojas de trabajo</figcaption>
 </figure>
 
@@ -21,7 +21,7 @@ Cada hoja de trabajo puede ser de uno de los siguientes tipos:
 - Tareas de mapa
 
 <figure>
-	<img src="/help/sugo/keszites-sheet-types.jpg" alt="Tipos de hojas de trabajo" />
+	<img src="/help/sugo/en/keszites-sheet-types.jpg" alt="Tipos de hojas de trabajo" />
 	<figcaption>Tipos de hojas de trabajo</figcaption>
 </figure>
 

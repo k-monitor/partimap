@@ -10,7 +10,7 @@ Naują apklausą galite sukurti puslapyje **Apklausos**.
 Taip sukuriama nauja apklausa.
 
 <figure>
-	<img src="/help/sugo/keszites-new-survey.jpg" alt="Apklausos kūrimas" />
+	<img src="/help/sugo/en/keszites-new-survey.jpg" alt="Apklausos kūrimas" />
 	<figcaption>Apklausos kūrimo eiga</figcaption>
 </figure>
 

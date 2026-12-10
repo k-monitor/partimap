@@ -38,6 +38,6 @@ Beim Bearbeiten des Arbeitsblatts lässt sich Folgendes festlegen:
 > ⚠️ **Wichtig:** Änderungen werden erst gespeichert, wenn Sie auf die Schaltfläche **Speichern** klicken. Gespeicherte Änderungen erscheinen sofort in der öffentlichen Umfrage.
 
 <figure>
-	<img src="/help/sugo/keszites-map-question-sheet.png" alt="Oberfläche des Arbeitsblatts „Fragen und Karte“" />
+	<img src="/help/sugo/en/keszites-map-question-sheet.jpg" alt="Oberfläche des Arbeitsblatts „Fragen und Karte“" />
 	<figcaption>Oberfläche des Arbeitsblatts „Fragen und Karte“</figcaption>
 </figure>

@@ -17,12 +17,13 @@ Unter den allgemeinen Angaben und Einstellungen stehen folgende Möglichkeiten z
 5. Einrichten eines passwortgeschützten Zugriffs, um den Kreis der Teilnehmenden einzuschränken;
 6. Festlegen eines individuellen Facebook-Vorschautextes und -Vorschaubilds;
 7. Angabe von Name und Kontakt des Datenerfassers;
-8. Festlegen einer individuellen Dankesnachricht und eines Weiterleitungslinks;
-9. Ein- und Ausschalten der Teilen-Buttons (Facebook, X/Twitter, E-Mail);
-10. Anfordern stündlicher oder täglicher E-Mail-Benachrichtigungen über neue Antworten.
+8. Beschreiben des Zwecks der Datenerhebung;
+9. Festlegen einer individuellen Dankesnachricht;
+10. Festlegen eines Weiterleitungslinks und Ein- und Ausschalten der Teilen-Buttons (Facebook, X/Twitter, E-Mail);
+11. Anfordern stündlicher oder täglicher E-Mail-Benachrichtigungen über neue Antworten.
 
 <figure>
-	<img src="/help/sugo/keszites-datasheet.jpg" alt="Bestandteile des Umfrage-Datenblatts" />
+	<img src="/help/sugo/en/keszites-datasheet.jpg" alt="Bestandteile des Umfrage-Datenblatts" />
 	<figcaption>Bestandteile des Umfrage-Datenblatts</figcaption>
 </figure>
 

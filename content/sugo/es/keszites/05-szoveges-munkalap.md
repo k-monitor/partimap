@@ -27,6 +27,6 @@ En la hoja de trabajo de tipo Texto se pueden editar los siguientes elementos:
 > ⚠️ **Importante:** Los cambios solo se registran al hacer clic en el botón **Guardar**. Los cambios guardados aparecen inmediatamente en la encuesta pública.
 
 <figure>
-	<img src="/help/sugo/keszites-text-sheet.png" alt="Interfaz de la hoja de trabajo de tipo Texto" />
+	<img src="/help/sugo/en/keszites-text-sheet.jpg" alt="Interfaz de la hoja de trabajo de tipo Texto" />
 	<figcaption>Interfaz de la hoja de trabajo de tipo Texto</figcaption>
 </figure>

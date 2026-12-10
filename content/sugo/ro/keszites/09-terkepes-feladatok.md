@@ -60,7 +60,7 @@ Elementele pot fi încărcate pe hartă în mai multe moduri, cu ajutorul ferest
 Pe hărți există și posibilitatea de a căuta un anumit element. Cu funcția de căutare putem căuta printre elementele de hartă create de noi.
 
 <figure>
-	<img src="/help/sugo/keszites-map-task-sheet.png" alt="Interfața paginii de tip Acțiuni pe hartă" />
+	<img src="/help/sugo/en/keszites-map-task-sheet.jpg" alt="Interfața paginii de tip Acțiuni pe hartă" />
 	<figcaption>Interfața paginii de tip Acțiuni pe hartă</figcaption>
 </figure>
 

@@ -27,6 +27,6 @@ Pe pagina de tip Text pot fi editate următoarele elemente:
 > ⚠️ **Important:** Modificările sunt înregistrate doar după ce faci clic pe butonul **Salvează**. Modificările salvate apar imediat în chestionarul public.
 
 <figure>
-	<img src="/help/sugo/keszites-text-sheet.png" alt="Interfața paginii de tip Text" />
+	<img src="/help/sugo/en/keszites-text-sheet.jpg" alt="Interfața paginii de tip Text" />
 	<figcaption>Interfața paginii de tip Text</figcaption>
 </figure>

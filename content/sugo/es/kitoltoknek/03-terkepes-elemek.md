@@ -5,7 +5,7 @@ En algunas hojas de trabajo puedes explorar los elementos dibujados en el mapa.
 ## Manejo del mapa
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-map-controls.jpg" alt="Interacciones de los visitantes en las hojas de trabajo con mapa" />
+	<img src="/help/sugo/en/kitoltoknek-map-controls.jpg" alt="Interacciones de los visitantes en las hojas de trabajo con mapa" />
 	<figcaption>Interacciones de los visitantes en las hojas de trabajo con mapa.</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ Puedes abrirlos:
 - o desde la lista del panel lateral.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-open-features.jpg" alt="Apertura de los elementos del mapa" />
+	<img src="/help/sugo/en/kitoltoknek-open-features.jpg" alt="Apertura de los elementos del mapa" />
 	<figcaption>Formas de abrir los elementos del mapa en las hojas de trabajo con mapa</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ La valoración puede ser de estos tipos:
 ### Calificación con estrellas
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-rating-stars.png" alt="Calificación con estrellas" />
+	<img src="/help/sugo/en/kitoltoknek-rating-stars.jpg" alt="Calificación con estrellas" />
 	<figcaption>Opciones de valoración en las hojas de trabajo con mapa: tipo estrellas</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Puedes valorar los elementos con estrellas en una escala de hasta cinco.
 ### Calificación positiva/negativa
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-rating-like.png" alt="Valoración me gusta – no me gusta" />
+	<img src="/help/sugo/en/kitoltoknek-rating-like.jpg" alt="Valoración me gusta – no me gusta" />
 	<figcaption>Opciones de valoración en las hojas de trabajo con mapa: tipo botón me gusta / no me gusta</figcaption>
 </figure>
 

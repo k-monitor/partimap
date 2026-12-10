@@ -9,7 +9,7 @@ Făcând clic pe butonul **Adaugă pagină nouă**, poți crea o pagină nouă �
 Ordinea paginilor poate fi modificată cu ajutorul săgeților în sus și în jos, iar paginile care nu mai sunt necesare pot fi șterse făcând clic pe pictograma coș de gunoi.
 
 <figure>
-	<img src="/help/sugo/keszites-sheet-list.png" alt="Lista paginilor" />
+	<img src="/help/sugo/en/keszites-sheet-list.jpg" alt="Lista paginilor" />
 	<figcaption>Lista paginilor</figcaption>
 </figure>
 
@@ -21,7 +21,7 @@ Paginile pot fi setate la unul dintre următoarele tipuri:
 - Acțiuni pe hartă
 
 <figure>
-	<img src="/help/sugo/keszites-sheet-types.jpg" alt="Tipurile de pagini" />
+	<img src="/help/sugo/en/keszites-sheet-types.jpg" alt="Tipurile de pagini" />
 	<figcaption>Tipurile de pagini</figcaption>
 </figure>
 

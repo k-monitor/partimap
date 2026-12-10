@@ -5,7 +5,7 @@ Kai kuriuose darbalapiuose galite naršyti žemėlapyje nubraižytus elementus.
 ## Žemėlapio valdymas
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-map-controls.jpg" alt="Lankytojo veiksmai žemėlapio darbalapiuose" />
+	<img src="/help/sugo/en/kitoltoknek-map-controls.jpg" alt="Lankytojo veiksmai žemėlapio darbalapiuose" />
 	<figcaption>Lankytojo veiksmai žemėlapio darbalapiuose.</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ Juos galite atidaryti:
 - arba iš šoninėje juostoje esančio sąrašo.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-open-features.jpg" alt="Žemėlapio elementų atidarymas" />
+	<img src="/help/sugo/en/kitoltoknek-open-features.jpg" alt="Žemėlapio elementų atidarymas" />
 	<figcaption>Žemėlapio elementų atidarymo būdai žemėlapio darbalapiuose</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Vertinimas gali būti tokio tipo:
 ### Įvertinimas žvaigždutėmis
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-rating-stars.png" alt="Įvertinimas žvaigždutėmis" />
+	<img src="/help/sugo/en/kitoltoknek-rating-stars.jpg" alt="Įvertinimas žvaigždutėmis" />
 	<figcaption>Vertinimo galimybės žemėlapio darbalapiuose: žvaigždutės</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Elementus galite įvertinti žvaigždutėmis daugiausia penkių balų skalėje.
 ### Patinka / nepatinka vertinimas
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-rating-like.png" alt="Patinka / nepatinka vertinimas" />
+	<img src="/help/sugo/en/kitoltoknek-rating-like.jpg" alt="Patinka / nepatinka vertinimas" />
 	<figcaption>Vertinimo galimybės žemėlapio darbalapiuose: mygtukai „patinka“ / „nepatinka“</figcaption>
 </figure>
 

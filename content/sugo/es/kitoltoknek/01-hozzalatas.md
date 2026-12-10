@@ -5,7 +5,7 @@ En la primera página de la encuesta, para poder continuar debes aceptar los **T
 Para moverte entre las páginas de la encuesta, usa los **botones azules Siguiente y Atrás** de la parte inferior.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-consent.jpg" alt="Aceptación de la Política de Privacidad" />
+	<img src="/help/sugo/en/kitoltoknek-consent.jpg" alt="Aceptación de la Política de Privacidad" />
 	<figcaption>Es obligatorio aceptar la Política de Privacidad para ver y rellenar la encuesta</figcaption>
 </figure>
 

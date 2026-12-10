@@ -60,7 +60,7 @@ Im Importfenster wird auch angezeigt, wie viele Elemente aus der jeweiligen Quel
 Auf den Karten lässt sich auch nach einem bestimmten Element suchen. Mit der Suchfunktion können wir unter den von uns erstellten Kartenelementen suchen.
 
 <figure>
-	<img src="/help/sugo/keszites-map-task-sheet.png" alt="Oberfläche des Arbeitsblatts „Kartenaufgaben“" />
+	<img src="/help/sugo/en/keszites-map-task-sheet.jpg" alt="Oberfläche des Arbeitsblatts „Kartenaufgaben“" />
 	<figcaption>Oberfläche des Arbeitsblatts „Kartenaufgaben“</figcaption>
 </figure>
 
