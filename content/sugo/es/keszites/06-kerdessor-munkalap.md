@@ -31,7 +31,7 @@ En la hoja de trabajo de tipo Preguntas se pueden editar los siguientes elemento
 > ⚠️ **Importante:** Los cambios solo se registran al hacer clic en el botón **Guardar**. Los cambios guardados aparecen inmediatamente en la encuesta pública.
 
 <figure>
-	<img src="/help/sugo/keszites-question-sheet.png" alt="Interfaz de la hoja de trabajo de tipo Preguntas" />
+	<img src="/help/sugo/en/keszites-question-sheet.jpg" alt="Interfaz de la hoja de trabajo de tipo Preguntas" />
 	<figcaption>Interfaz de la hoja de trabajo de tipo Preguntas</figcaption>
 </figure>
 
@@ -46,12 +46,12 @@ En el bloque Encuesta, las preguntas:
 - Si marcas la opción Agregar respuestas a marcadores de mapas con fines de análisis, la respuesta se incluye en las exportaciones de mapa (.kml), de modo que los datos del mapa se pueden filtrar y analizar más adelante.
 
 <figure>
-	<img src="/help/sugo/keszites-question-actions.png" alt="Interacciones relacionadas con las preguntas" />
+	<img src="/help/sugo/en/keszites-question-actions.jpg" alt="Interacciones relacionadas con las preguntas" />
 	<figcaption>Interacciones relacionadas con las preguntas: copiar, mover, eliminar</figcaption>
 </figure>
 
 <figure>
-	<img src="/help/sugo/keszites-question-modal.png" alt="Ventana de edición de una pregunta" />
+	<img src="/help/sugo/en/keszites-question-modal.jpg" alt="Ventana de edición de una pregunta" />
 	<figcaption>Interacciones relacionadas con las preguntas: hacerlas obligatorias, función SI</figcaption>
 </figure>
 

@@ -19,7 +19,7 @@ Las preguntas marcadas con un asterisco (\*) son obligatorias.
 Mientras no las respondas, no podrás pasar a la siguiente hoja de trabajo ni enviar la encuesta.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-required.jpg" alt="Indicación de las preguntas obligatorias" />
+	<img src="/help/sugo/en/kitoltoknek-required.jpg" alt="Indicación de las preguntas obligatorias" />
 	<figcaption>Delante de las preguntas obligatorias hay un asterisco rojo; sin responderlas no se puede continuar. Con la goma de borrar puedes eliminar tu respuesta.</figcaption>
 </figure>
 

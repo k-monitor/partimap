@@ -60,7 +60,7 @@ En la ventana de importación también se muestra el número de elementos import
 En los mapas también es posible buscar un elemento concreto. Con la función de búsqueda podemos buscar entre los elementos del mapa que hemos creado.
 
 <figure>
-	<img src="/help/sugo/keszites-map-task-sheet.png" alt="Interfaz de la hoja de trabajo de tipo Tareas de mapa" />
+	<img src="/help/sugo/en/keszites-map-task-sheet.jpg" alt="Interfaz de la hoja de trabajo de tipo Tareas de mapa" />
 	<figcaption>Interfaz de la hoja de trabajo de tipo Tareas de mapa</figcaption>
 </figure>
 

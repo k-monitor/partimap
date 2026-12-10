@@ -8,7 +8,7 @@ If necessary, zoom in on the area you want, or record your current position by c
 For this, you need to allow your browser to share your current location.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-tasks.png" alt="Map tasks for respondents" />
+	<img src="/help/sugo/en/kitoltoknek-draw-tasks.jpg" alt="Map tasks for respondents" />
 	<figcaption>Variations of map tasks for respondents</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ If you need to mark a route or a section:
 4. To finish, double-click the end point.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-line.png" alt="Drawing a line" />
+	<img src="/help/sugo/en/kitoltoknek-draw-line.jpg" alt="Drawing a line" />
 	<figcaption>Drawing a line on an interactive map sheet</figcaption>
 </figure>
 
@@ -64,7 +64,7 @@ If you want to mark an entire area:
 3. Click the starting point to close the area.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-polygon.png" alt="Marking an area" />
+	<img src="/help/sugo/en/kitoltoknek-draw-polygon.jpg" alt="Marking an area" />
 	<figcaption>Marking an area on an interactive map sheet</figcaption>
 </figure>
 

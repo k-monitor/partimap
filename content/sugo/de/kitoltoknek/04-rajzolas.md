@@ -8,7 +8,7 @@ Zoomen Sie bei Bedarf in den gewünschten Bereich hinein, oder erfassen Sie Ihre
 Dazu müssen Sie im Browser die Freigabe Ihres aktuellen Standorts erlauben.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-tasks.png" alt="Kartenaufgaben für Teilnehmende" />
+	<img src="/help/sugo/en/kitoltoknek-draw-tasks.jpg" alt="Kartenaufgaben für Teilnehmende" />
 	<figcaption>Varianten von Kartenaufgaben für Teilnehmende</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ Wenn Sie eine Route oder einen Abschnitt markieren sollen:
 4. Doppelklicken Sie zum Abschließen auf den Endpunkt.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-line.png" alt="Linie zeichnen" />
+	<img src="/help/sugo/en/kitoltoknek-draw-line.jpg" alt="Linie zeichnen" />
 	<figcaption>Eine Linie auf einem interaktiven Karten-Arbeitsblatt zeichnen</figcaption>
 </figure>
 
@@ -64,7 +64,7 @@ Wenn Sie eine ganze Fläche markieren möchten:
 3. Schließen Sie die Fläche ab, indem Sie auf den Startpunkt klicken.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-draw-polygon.png" alt="Fläche markieren" />
+	<img src="/help/sugo/en/kitoltoknek-draw-polygon.jpg" alt="Fläche markieren" />
 	<figcaption>Eine Fläche auf einem interaktiven Karten-Arbeitsblatt markieren</figcaption>
 </figure>
 

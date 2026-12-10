@@ -31,7 +31,7 @@ Darbalapyje „Klausimai“ galima redaguoti šiuos elementus:
 > ⚠️ **Svarbu:** Pakeitimai įrašomi tik spustelėjus mygtuką **Išsaugoti**. Išsaugoti pakeitimai iš karto rodomi viešoje apklausoje.
 
 <figure>
-	<img src="/help/sugo/keszites-question-sheet.png" alt="Darbalapio „Klausimai“ sąsaja" />
+	<img src="/help/sugo/en/keszites-question-sheet.jpg" alt="Darbalapio „Klausimai“ sąsaja" />
 	<figcaption>Darbalapio „Klausimai“ sąsaja</figcaption>
 </figure>
 
@@ -46,12 +46,12 @@ Bloke „Apklausa“ klausimus galima:
 - Pažymėjus parinktį „Pridėti klausimus kaip žymeklius žemėlapyje analizei“, atsakymas įtraukiamas į žemėlapio eksportus (.kml), todėl žemėlapio duomenis vėliau galima filtruoti ir analizuoti.
 
 <figure>
-	<img src="/help/sugo/keszites-question-actions.png" alt="Su klausimais susiję veiksmai" />
+	<img src="/help/sugo/en/keszites-question-actions.jpg" alt="Su klausimais susiję veiksmai" />
 	<figcaption>Su klausimais susiję veiksmai: kopijavimas, perkėlimas, ištrynimas</figcaption>
 </figure>
 
 <figure>
-	<img src="/help/sugo/keszites-question-modal.png" alt="Klausimo redagavimo langas" />
+	<img src="/help/sugo/en/keszites-question-modal.jpg" alt="Klausimo redagavimo langas" />
 	<figcaption>Su klausimais susiję veiksmai: privalomumo nustatymas, funkcija JEIGU</figcaption>
 </figure>
 

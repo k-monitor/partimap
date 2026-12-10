@@ -31,7 +31,7 @@ Auf dem Arbeitsblatt „Fragen“ können folgende Elemente bearbeitet werden:
 > ⚠️ **Wichtig:** Änderungen werden erst gespeichert, wenn Sie auf die Schaltfläche **Speichern** klicken. Gespeicherte Änderungen erscheinen sofort in der öffentlichen Umfrage.
 
 <figure>
-	<img src="/help/sugo/keszites-question-sheet.png" alt="Oberfläche des Arbeitsblatts „Fragen“" />
+	<img src="/help/sugo/en/keszites-question-sheet.jpg" alt="Oberfläche des Arbeitsblatts „Fragen“" />
 	<figcaption>Oberfläche des Arbeitsblatts „Fragen“</figcaption>
 </figure>
 
@@ -46,12 +46,12 @@ Im Block „Umfrage“ können die Fragen:
 - Ist die Option „Antworten zur Kartenauswertung hinzufügen“ angehakt, wird die Antwort in die Kartenexporte (.kml) aufgenommen, sodass sich die Kartendaten später filtern und auswerten lassen.
 
 <figure>
-	<img src="/help/sugo/keszites-question-actions.png" alt="Interaktionen bei Fragen" />
+	<img src="/help/sugo/en/keszites-question-actions.jpg" alt="Interaktionen bei Fragen" />
 	<figcaption>Interaktionen bei Fragen: Duplizieren, Verschieben, Löschen</figcaption>
 </figure>
 
 <figure>
-	<img src="/help/sugo/keszites-question-modal.png" alt="Bearbeitungsfenster einer Frage" />
+	<img src="/help/sugo/en/keszites-question-modal.jpg" alt="Bearbeitungsfenster einer Frage" />
 	<figcaption>Interaktionen bei Fragen: als Pflichtfrage festlegen, Bedingung („Nur anzeigen, wenn…“)</figcaption>
 </figure>
 

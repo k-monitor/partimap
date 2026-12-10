@@ -19,7 +19,7 @@ Atsakymą į klausimą taip pat galite ištrinti spustelėję raudoną trintuko 
 Kol į juos neatsakysite, negalėsite pereiti į kitą darbalapį ar pateikti apklausos.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-required.jpg" alt="Privalomų klausimų žymėjimas" />
+	<img src="/help/sugo/en/kitoltoknek-required.jpg" alt="Privalomų klausimų žymėjimas" />
 	<figcaption>Prie privalomų klausimų rodoma raudona žvaigždutė – neatsakę į juos negalėsite tęsti. Trintuko piktograma galite ištrinti savo atsakymą.</figcaption>
 </figure>
 

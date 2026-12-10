@@ -5,7 +5,7 @@ Norėdami tęsti, pirmajame apklausos puslapyje turite sutikti su **naudojimo ta
 Tarp apklausos puslapių galite naršyti apačioje esančiais mėlynais **mygtukais Kitas ir Atgal**.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-consent.jpg" alt="Sutikimas su privatumo politika" />
+	<img src="/help/sugo/en/kitoltoknek-consent.jpg" alt="Sutikimas su privatumo politika" />
 	<figcaption>Norint peržiūrėti ir užpildyti apklausą, būtina sutikti su privatumo politika</figcaption>
 </figure>
 

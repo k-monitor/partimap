@@ -31,7 +31,7 @@ Pe pagina de tip Întrebări pot fi editate următoarele elemente:
 > ⚠️ **Important:** Modificările sunt înregistrate doar după ce faci clic pe butonul **Salvează**. Modificările salvate apar imediat în chestionarul public.
 
 <figure>
-	<img src="/help/sugo/keszites-question-sheet.png" alt="Interfața paginii de tip Întrebări" />
+	<img src="/help/sugo/en/keszites-question-sheet.jpg" alt="Interfața paginii de tip Întrebări" />
 	<figcaption>Interfața paginii de tip Întrebări</figcaption>
 </figure>
 
@@ -46,12 +46,12 @@ Pe pagina de tip Întrebări pot fi editate următoarele elemente:
 - dacă bifezi opțiunea Adaugă mențiuni la simbolurile de pe hartă pentru analiză, răspunsul este inclus în exporturile cartografice (.kml), astfel încât datele de hartă pot fi filtrate și analizate ulterior.
 
 <figure>
-	<img src="/help/sugo/keszites-question-actions.png" alt="Interacțiuni legate de întrebări" />
+	<img src="/help/sugo/en/keszites-question-actions.jpg" alt="Interacțiuni legate de întrebări" />
 	<figcaption>Interacțiunile legate de întrebări: copiere, mutare, ștergere</figcaption>
 </figure>
 
 <figure>
-	<img src="/help/sugo/keszites-question-modal.png" alt="Fereastra de editare a întrebării" />
+	<img src="/help/sugo/en/keszites-question-modal.jpg" alt="Fereastra de editare a întrebării" />
 	<figcaption>Interacțiuni legate de întrebări: setarea ca obligatorie, funcția DACĂ</figcaption>
 </figure>
 

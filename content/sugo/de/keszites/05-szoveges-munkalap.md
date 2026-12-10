@@ -27,6 +27,6 @@ Auf dem Arbeitsblatt „Text“ können folgende Elemente bearbeitet werden:
 > ⚠️ **Wichtig:** Änderungen werden erst gespeichert, wenn Sie auf die Schaltfläche **Speichern** klicken. Gespeicherte Änderungen erscheinen sofort in der öffentlichen Umfrage.
 
 <figure>
-	<img src="/help/sugo/keszites-text-sheet.png" alt="Oberfläche des Arbeitsblatts „Text“" />
+	<img src="/help/sugo/en/keszites-text-sheet.jpg" alt="Oberfläche des Arbeitsblatts „Text“" />
 	<figcaption>Oberfläche des Arbeitsblatts „Text“</figcaption>
 </figure>

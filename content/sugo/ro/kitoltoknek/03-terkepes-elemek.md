@@ -5,7 +5,7 @@ Pe unele pagini poți explora elementele desenate pe hartă.
 ## Utilizarea hărții
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-map-controls.jpg" alt="Interacțiunile vizitatorilor pe paginile cu hartă" />
+	<img src="/help/sugo/en/kitoltoknek-map-controls.jpg" alt="Interacțiunile vizitatorilor pe paginile cu hartă" />
 	<figcaption>Interacțiunile vizitatorilor pe paginile cu hartă.</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ Le poți deschide:
 - sau din lista din panoul lateral.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-open-features.jpg" alt="Deschiderea elementelor de hartă" />
+	<img src="/help/sugo/en/kitoltoknek-open-features.jpg" alt="Deschiderea elementelor de hartă" />
 	<figcaption>Modurile de deschidere a elementelor de hartă pe paginile cu hartă</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Evaluarea poate avea următoarea formă:
 ### Evaluare cu stele
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-rating-stars.png" alt="Evaluare cu stele" />
+	<img src="/help/sugo/en/kitoltoknek-rating-stars.jpg" alt="Evaluare cu stele" />
 	<figcaption>Opțiuni de evaluare pe paginile cu hartă: tipul cu stele</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Poți evalua elementele cu ajutorul stelelor, pe o scală de maximum cinci.
 ### Evaluare like / dislike
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-rating-like.png" alt="Evaluare Îmi place – Nu îmi place" />
+	<img src="/help/sugo/en/kitoltoknek-rating-like.jpg" alt="Evaluare Îmi place – Nu îmi place" />
 	<figcaption>Opțiuni de evaluare pe paginile cu hartă: tipul cu butoane Îmi place – Nu îmi place</figcaption>
 </figure>
 

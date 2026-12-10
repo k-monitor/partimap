@@ -60,7 +60,7 @@ The import window also shows the number of elements that can be imported from ea
 You can also search for a specific element on the maps. The search function lets you search among the map elements you have created.
 
 <figure>
-	<img src="/help/sugo/keszites-map-task-sheet.png" alt="Map tasks sheet interface" />
+	<img src="/help/sugo/en/keszites-map-task-sheet.jpg" alt="Map tasks sheet interface" />
 	<figcaption>Map tasks sheet interface</figcaption>
 </figure>
 

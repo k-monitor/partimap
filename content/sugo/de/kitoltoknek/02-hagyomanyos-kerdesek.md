@@ -19,7 +19,7 @@ Mit einem Sternchen (\*) gekennzeichnete Fragen sind Pflichtfragen.
 Solange Sie diese nicht beantwortet haben, können Sie nicht zum nächsten Arbeitsblatt wechseln und den Fragebogen nicht absenden.
 
 <figure>
-	<img src="/help/sugo/kitoltoknek-required.jpg" alt="Kennzeichnung von Pflichtfragen" />
+	<img src="/help/sugo/en/kitoltoknek-required.jpg" alt="Kennzeichnung von Pflichtfragen" />
 	<figcaption>Vor Pflichtfragen steht ein rotes Sternchen – ohne sie zu beantworten, geht es nicht weiter. Mit dem Radiergummi können Sie Ihre Antwort löschen.</figcaption>
 </figure>
 
